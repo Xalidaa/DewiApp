@@ -3,6 +3,7 @@ using DewiApp.DAL.Contexts;
 using DewiApp.Models;
 using DewiApp.Utilities.Enums;
 using DewiApp.Utilities.Extensions;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using System.Threading.Tasks;
@@ -10,6 +11,7 @@ using System.Threading.Tasks;
 namespace DewiApp.Areas.Admin.Controllers
 {
     [Area("Admin")]
+    [Authorize(Roles = "Admin")]
     public class WorkerController : Controller
     {
         private readonly AppDbContext _context;

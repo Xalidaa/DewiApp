@@ -1,0 +1,26 @@
+﻿@using DewiApp.ViewModels
+@model LoginVM
+<div class="container mt-5 mb-5">
+    <h4>Welcome Back!</h4>
+    <form method="post">
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+        <div class="mb-3">
+            <label asp-for="UserNameOrEmail" class="form-label">UserNameOrEmail</label>
+            <input asp-for="UserNameOrEmail" class="form-control">
+            <span asp-validation-for="UserNameOrEmail"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Password" class="form-label">Password</label>
+            <input asp-for="Password" class="form-control">
+            <span asp-validation-for="Password"></span>
+        </div>
+        <div class="mb-3 form-check">
+            <input asp-for="IsPersisted" type="checkbox" class="form-check-input" >
+            <label class="form-check-label" asp-for="IsPersisted">Remember me</label>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>
+
+

@@ -7,6 +7,50 @@
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\areas\\admin\\controllers\\workercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\viewmodels\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\viewmodels\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\utilities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\utilities\\enums\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\areas\\admin\\views\\worker\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -47,10 +91,6 @@
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
@@ -59,16 +99,8 @@
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\dal\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -91,10 +123,6 @@
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|c:\\users\\dell\\desktop\\dewiapp\\dewiapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{06989D6D-6059-43C1-A81F-841D55BD29DA}|DewiApp\\DewiApp.csproj|solutionrelative:dewiapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
@@ -106,63 +134,132 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Update.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
+              "DocumentIndex": 0,
+              "Title": "WorkerController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:13:38.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "DewiApp\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T12:20:58.749Z",
+              "WhenOpened": "2026-01-20T18:48:41.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Enums\\UserRole.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Utilities\\Enums\\UserRole.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Enums\\UserRole.cs",
+              "RelativeToolTip": "DewiApp\\Utilities\\Enums\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:36:58.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "DewiApp\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T18:32:22.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\ViewModels\\LoginVM.cs",
+              "RelativeDocumentMoniker": "DewiApp\\ViewModels\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\ViewModels\\LoginVM.cs",
+              "RelativeToolTip": "DewiApp\\ViewModels\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:28:24.676Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "UpdateWorkerVM.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\ViewModels\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "DewiApp\\ViewModels\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\ViewModels\\RegisterVM.cs",
+              "RelativeToolTip": "DewiApp\\ViewModels\\RegisterVM.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T12:19:33.404Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBEAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T12:02:04.438Z",
+              "WhenOpened": "2026-01-20T18:28:16.816Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Validator.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Extensions\\Validator.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Utilities\\Extensions\\Validator.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Extensions\\Validator.cs",
-              "RelativeToolTip": "DewiApp\\Utilities\\Extensions\\Validator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "DewiApp\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAowDkAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T11:54:16.722Z",
+              "WhenOpened": "2026-01-20T18:24:54.909Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\AppUser.cs",
+              "RelativeToolTip": "DewiApp\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T18:20:15.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:59:39.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "CreateWorkerVM.cs",
               "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
               "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\CreateWorkerVM.cs",
@@ -175,228 +272,46 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 18,
+              "Title": "Validator.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Extensions\\Validator.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Utilities\\Extensions\\Validator.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Extensions\\Validator.cs",
+              "RelativeToolTip": "DewiApp\\Utilities\\Extensions\\Validator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:54:16.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
               "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
               "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
               "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Worker\\Index.cshtml",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAIBJwCQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-20T11:31:59.836Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WorkerController.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Controllers\\WorkerController.cs",
-              "ViewState": "AgIAAIYAAAAAAAAAAAAIwJUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T11:26:22.961Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GetWorkerVM.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T11:27:36.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "FileSize.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Enums\\FileSize.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Utilities\\Enums\\FileSize.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Enums\\FileSize.cs",
-              "RelativeToolTip": "DewiApp\\Utilities\\Enums\\FileSize.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T11:53:44.325Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Worker.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Worker.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Models\\Worker.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Worker.cs",
-              "RelativeToolTip": "DewiApp\\Models\\Worker.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T11:12:07.028Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Common\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Models\\Common\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Common\\BaseEntity.cs",
-              "RelativeToolTip": "DewiApp\\Models\\Common\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T11:12:22.26Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\appsettings.json",
-              "RelativeDocumentMoniker": "DewiApp\\appsettings.json",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\appsettings.json",
-              "RelativeToolTip": "DewiApp\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-20T11:14:09.458Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 11,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\DAL\\Contexts\\AppDbContext.cs",
               "RelativeDocumentMoniker": "DewiApp\\DAL\\Contexts\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\DAL\\Contexts\\AppDbContext.cs",
               "RelativeToolTip": "DewiApp\\DAL\\Contexts\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-20T11:09:22.441Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAEgAAAAAAAAAAAAIwFoBAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T10:59:44.857Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "DewiApp\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAEACAAAAAAAAAAAIwE4CAABIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T10:54:29.076Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Program.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Program.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Program.cs",
-              "RelativeToolTip": "DewiApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T10:59:10.867Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "DewiApp\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T10:52:30.105Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "DashboardController.cs",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Controllers\\DashboardController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T10:59:39.088Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "_AdminLayout.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T11:00:05.215Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T11:00:47.598Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "DewiApp\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T10:54:17.709Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
-              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-20T11:00:23.863Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 10,
               "Title": "ScaffoldingReadMe.txt",
               "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "DewiApp\\ScaffoldingReadMe.txt",
@@ -409,7 +324,215 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Program.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Program.cs",
+              "RelativeToolTip": "DewiApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:59:10.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Worker\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T12:02:04.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UpdateWorkerVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\UpdateWorkerVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T12:19:33.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Worker\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T12:20:58.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "GetWorkerVM.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\ViewModels\\Worker\\GetWorkerVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:27:36.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FileSize.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Enums\\FileSize.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Utilities\\Enums\\FileSize.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Utilities\\Enums\\FileSize.cs",
+              "RelativeToolTip": "DewiApp\\Utilities\\Enums\\FileSize.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:53:44.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Worker.cs",
+              "RelativeToolTip": "DewiApp\\Models\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:12:07.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Models\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Models\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "DewiApp\\Models\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:12:22.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\appsettings.json",
+              "RelativeDocumentMoniker": "DewiApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\appsettings.json",
+              "RelativeToolTip": "DewiApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T11:14:09.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAIwFoBAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T10:59:44.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DewiApp\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAEACAAAAAAAAAAAIwE4CAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T10:54:29.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 23,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "DewiApp\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "DewiApp\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIBJwBUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:52:30.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T11:00:05.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T11:00:47.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DewiApp\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T10:54:17.709Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "DewiApp\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T11:00:23.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\DewiApp\\DewiApp\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "DewiApp\\Views\\Shared\\_Layout.cshtml",
@@ -419,10 +542,6 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-20T10:54:00.365Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             }
           ]
         }
