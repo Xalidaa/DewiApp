@@ -1,0 +1,32 @@
+﻿@using DewiApp.Areas.Admin.ViewModels.Worker
+@model UpdateWorkerVM
+<div style="object-fit:cover; padding:20px">
+    <h4>Update Worker</h4>
+    <form method="post" enctype="multipart/form-data">
+
+        <div class="form-group">
+            <img src="~/assets/img/team/@Model.Image" alt="" style="width:100%; max-width:300px;height:auto"/>
+            <input asp-for="Image" type="text" class="form-control" hidden>
+
+        </div>
+        <div class="form-group">
+            <label asp-for="FullName">FullName</label>
+            <input asp-for="FullName" class="form-control" placeholder="FullName">
+            <span asp-validation-for="FullName"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Designation">Designation</label>
+            <input asp-for="Designation" class="form-control" placeholder="Designation">
+            <span asp-validation-for="Designation"></span>
+        </div>
+        <div class="form-group">
+            <label asp-for="Photo">Image</label>
+            <input asp-for="Photo" class="form-control">
+            <span asp-validation-for="Photo"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+        <button asp-controller="Worker" asp-action="Index" class="btn btn-secondary">Cancel</button>
+    </form>
+
+</div>
